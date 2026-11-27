@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+checkpoints/
+.ipynb_checkpoints/
+*.docx
+*.jpeg
+*.jpg
+*.png
